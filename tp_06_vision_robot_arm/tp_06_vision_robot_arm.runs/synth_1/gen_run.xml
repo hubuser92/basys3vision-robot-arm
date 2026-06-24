@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="synth_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1779438836" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/top_camera_shape.dcp">
+  <File Type="VDS-TIMINGSUMMARY" Name="design_1_visoin_robot_2_wrapper_timing_summary_synth.rpt"/>
+  <File Type="RDS-DCP" Name="design_1_visoin_robot_2_wrapper.dcp"/>
+  <File Type="RDS-UTIL-PB" Name="design_1_visoin_robot_2_wrapper_utilization_synth.pb"/>
+  <File Type="RDS-UTIL" Name="design_1_visoin_robot_2_wrapper_utilization_synth.rpt"/>
+  <File Type="RDS-PROPCONSTRS" Name="design_1_visoin_robot_2_wrapper_drc_synth.rpt"/>
+  <File Type="RDS-RDS" Name="design_1_visoin_robot_2_wrapper.vds"/>
+  <File Type="REPORTS-TCL" Name="design_1_visoin_robot_2_wrapper_reports.tcl"/>
+  <File Type="VDS-TIMING-PB" Name="design_1_visoin_robot_2_wrapper_timing_summary_synth.pb"/>
+  <File Type="PA-TCL" Name="design_1_visoin_robot_2_wrapper.tcl"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/bd/design_1_visoin_robot_2/design_1_visoin_robot_2.bd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../SoC/tp_06_vision_robot_arm/vision_robotarm-vivado/sources_1/bd/design_1_visoin_robot_2/design_1_visoin_robot_2.bd"/>
+        <Attr Name="ImportTime" Val="1779262936"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PGENDIR/sources_1/bd/design_1_visoin_robot_2/hdl/design_1_visoin_robot_2_wrapper.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/new/box_sampler.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../SoC/tp_06_vision_robot_arm/vision_robotarm-vivado/sources_1/new/box_sampler.v"/>
+        <Attr Name="ImportTime" Val="1779258156"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/new/frame_buffer.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../SoC/tp_06_vision_robot_arm/vision_robotarm-vivado/sources_1/imports/new/frame_buffer.v"/>
+        <Attr Name="ImportTime" Val="1779258156"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/new/ov7670_capture.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../SoC/tp_06_vision_robot_arm/vision_robotarm-vivado/sources_1/imports/new/ov7670_capture.v"/>
+        <Attr Name="ImportTime" Val="1779258156"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/new/ov7670_init.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../SoC/tp_06_vision_robot_arm/vision_robotarm-vivado/sources_1/imports/new/ov7670_init.v"/>
+        <Attr Name="ImportTime" Val="1779258156"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/new/shape_classifier.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../SoC/tp_06_vision_robot_arm/vision_robotarm-vivado/sources_1/new/shape_classifier.v"/>
+        <Attr Name="ImportTime" Val="1779258156"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/new/vga_controller.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../SoC/tp_06_vision_robot_arm/vision_robotarm-vivado/sources_1/imports/new/vga_controller.v"/>
+        <Attr Name="ImportTime" Val="1779258156"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/new/top_camera_shape.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../SoC/tp_06_vision_robot_arm/vision_robotarm-vivado/sources_1/new/top_camera_shape.v"/>
+        <Attr Name="ImportTime" Val="1779258156"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/imports/new/camera.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../SoC/tp_06_vision_robot_arm/vision_robotarm-vivado/sources_1/imports/new/camera.v"/>
+        <Attr Name="ImportTime" Val="1779258156"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/new/digit_detector.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../SoC/tp_06_vision_robot_arm/vision_robotarm-vivado/sources_1/new/digit_detector.v"/>
+        <Attr Name="ImportTime" Val="1779258156"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/new/uart_rx.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../SoC/tp_06_vision_robot_arm/vision_robotarm-vivado/sources_1/new/uart_rx.v"/>
+        <Attr Name="ImportTime" Val="1779258156"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/sources_1/new/uart_tx.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../SoC/tp_06_vision_robot_arm/vision_robotarm-vivado/sources_1/new/uart_tx.v"/>
+        <Attr Name="ImportTime" Val="1779258156"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="design_1_visoin_robot_2_wrapper"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/fpga/Basys-3-Master.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../SoC/tp_06_vision_robot_arm/vision_robotarm-vivado/constrs_1/imports/fpga/Basys-3-Master.xdc"/>
+        <Attr Name="ImportTime" Val="1779258156"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <File Path="$PSRCDIR/utils_1/imports/synth_1/top_camera_shape.dcp">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedInSteps" Val="synth_1"/>
+        <Attr Name="AutoDcp" Val="1"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2024"/>
+    <Step Id="synth_design"/>
+  </Strategy>
+</GenRun>

@@ -1,0 +1,4 @@
+domain_path: /home/betaboy/workspace_ondevice_2/vision_robotarm-vitis/tp_06_platform/export/tp_06_platform/sw/standalone_microblaze_riscv_0
+app_src_dir: /opt/Xilinx/Vitis/2024.2/data/embeddedsw/lib/sw_apps/empty_application
+template: empty_application
+lang: c

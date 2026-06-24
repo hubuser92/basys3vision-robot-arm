@@ -1,0 +1,4 @@
+create libxil.a
+addlib /home/betaboy/workspace_ondevice_2/vision_robotarm-vitis/tp_06_platform/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp/libsrc/uartlite/src/libuartlite.a
+save
+end

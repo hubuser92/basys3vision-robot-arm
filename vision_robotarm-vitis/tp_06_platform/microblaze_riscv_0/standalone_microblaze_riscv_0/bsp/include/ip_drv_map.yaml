@@ -1,0 +1,9 @@
+axi_uartlite_0:
+- axi_uartlite
+- uartlite
+my_pwm_6ch_0:
+- my_pwm_6ch
+- None
+myip_shape_classifier_0:
+- myip_shape_classifier
+- None

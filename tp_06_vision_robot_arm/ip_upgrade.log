@@ -1,0 +1,1525 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Wed May 20 16:46:16 2026
+| Host         : betaboy running 64-bit Ubuntu 24.04.4 LTS
+| Command      : upgrade_ip
+| Device       : xc7a35tcpg236-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_visoin_robot_2_proc_sys_reset_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_visoin_robot_2_proc_sys_reset_0_0 (xilinx.com:ip:proc_sys_reset:5.0) from (Rev. 17) to (Rev. 16)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Wed May 20 16:46:16 2026
+| Host         : betaboy running 64-bit Ubuntu 24.04.4 LTS
+| Command      : upgrade_ip
+| Device       : xc7a35tcpg236-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_visoin_robot_2_microblaze_riscv_0_0'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the upgrade of design_1_visoin_robot_2_microblaze_riscv_0_0 (xilinx.com:ip:microblaze_riscv:1.0) from (Rev. 5) to (Rev. 3)
+
+After upgrade, an IP may have parameter differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality.
+
+2. Upgrade messages
+-------------------
+
+WARNING: upgrade cannot remove parameter C_USE_MEM_PROTECTION : there is no parameter called C_USE_MEM_PROTECTION in microblaze_riscv_v1_0
+
+3. Customization warnings
+-------------------------
+
+Parameter 'C_PMP_CFG0' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x00000000'
+
+Parameter 'C_PMP_CFG1' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x00000000'
+
+Parameter 'C_PMP_CFG2' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x00000000'
+
+Parameter 'C_PMP_CFG3' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x00000000'
+
+Parameter 'C_PMP_CFG4' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x00000000'
+
+Parameter 'C_PMP_CFG5' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x00000000'
+
+Parameter 'C_PMP_CFG6' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x00000000'
+
+Parameter 'C_PMP_CFG7' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x00000000'
+
+Parameter 'C_PMP_CFG8' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x00000000'
+
+Parameter 'C_PMP_CFG9' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x00000000'
+
+Parameter 'C_PMP_ADDR10' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR11' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR12' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR13' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR14' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR15' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR16' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR17' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR18' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR20' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR19' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR21' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR22' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR23' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR24' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR25' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR26' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR27' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR28' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR30' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR29' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR31' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR32' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR33' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR34' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR35' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR36' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR37' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR38' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR40' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR39' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR41' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR42' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR43' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR44' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR45' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR46' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR47' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR48' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR50' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR49' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR51' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR52' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR53' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR54' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR55' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR56' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR57' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR58' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR60' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR59' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR61' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR62' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR63' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR0' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR1' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR2' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR3' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR4' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR5' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR6' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR7' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR8' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ADDR9' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_ENHANCEMENTS' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0'
+
+Parameter 'C_PMP_DEBUG_INHIBIT' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_USE_AXI_DP_EXT_ADDR' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0'
+
+Parameter 'C_PMP_READ_ONLY' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x0000000000000000'
+
+Parameter 'C_PMP_CFG10' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x00000000'
+
+Parameter 'C_PMP_CFG11' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x00000000'
+
+Parameter 'C_PMP_CFG12' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x00000000'
+
+Parameter 'C_PMP_CFG13' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x00000000'
+
+Parameter 'C_PMP_CFG14' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x00000000'
+
+Parameter 'C_PMP_CFG15' is no longer present on the upgraded IP 'design_1_visoin_robot_2_microblaze_riscv_0_0', and cannot be set to '0x00000000'
+
+
+4. Debug Commands
+-----------------
+
+  The following debug information can be passed to Vivado as Tcl commands,
+in order to validate or debug the output of the upgrade flow.
+  You may consult any warnings from within this upgrade, and alter or remove
+the configuration parameter(s) which caused the warning; then execute the Tcl
+commands, and use the IP Customization GUI to verify the IP configuration.
+
+create_ip -vlnv xilinx.com:ip:microblaze_riscv:1.0 -user_name design_1_visoin_robot_2_microblaze_riscv_0_0
+set_property -dict "\
+  CONFIG.CLK.CLK.ASSOCIATED_BUSIF {M0_AXIS:S0_AXIS:M1_AXIS:S1_AXIS:M2_AXIS:S2_AXIS:M3_AXIS:S3_AXIS:M4_AXIS:S4_AXIS:M5_AXIS:S5_AXIS:M6_AXIS:S6_AXIS:M7_AXIS:S7_AXIS:M8_AXIS:S8_AXIS:M9_AXIS:S9_AXIS:M10_AXIS:S10_AXIS:M11_AXIS:S11_AXIS:M12_AXIS:S12_AXIS:M13_AXIS:S13_AXIS:M14_AXIS:S14_AXIS:M15_AXIS:S15_AXIS:DLMB:ILMB:M_AXI_DP:M_AXI_IP:M_AXI_DC:M_AXI_IC:M_ACE_DC:M_ACE_IC:MON_DLMB:MON_ILMB:MON_AXI_DP:MON_AXI_IP:MON_AXI_DC:MON_AXI_IC:MON_ACE_DC:MON_ACE_IC:S_AXI} \
+  CONFIG.CLK.CLK.ASSOCIATED_PORT {} \
+  CONFIG.CLK.CLK.ASSOCIATED_RESET {Reset} \
+  CONFIG.CLK.CLK.CLK_DOMAIN {/clk_wiz_clk_out1} \
+  CONFIG.CLK.CLK.FREQ_HZ {100000000} \
+  CONFIG.CLK.CLK.FREQ_TOLERANCE_HZ {0} \
+  CONFIG.CLK.CLK.INSERT_VIP {0} \
+  CONFIG.CLK.CLK.PHASE {0.0} \
+  CONFIG.CLK.DEBUG_ACLK.ASSOCIATED_BUSIF {DEBUG:S_AXI_DEBUG} \
+  CONFIG.CLK.DEBUG_ACLK.ASSOCIATED_PORT {} \
+  CONFIG.CLK.DEBUG_ACLK.ASSOCIATED_RESET {DEBUG_ARESETN} \
+  CONFIG.CLK.DEBUG_ACLK.CLK_DOMAIN {} \
+  CONFIG.CLK.DEBUG_ACLK.FREQ_HZ {30000000} \
+  CONFIG.CLK.DEBUG_ACLK.FREQ_TOLERANCE_HZ {0} \
+  CONFIG.CLK.DEBUG_ACLK.INSERT_VIP {0} \
+  CONFIG.CLK.DEBUG_ACLK.PHASE {0.0} \
+  CONFIG.C_ADDR_SIZE {32} \
+  CONFIG.C_ARCHID {0x0000000000000001} \
+  CONFIG.C_ASYNC_INTERRUPT {1} \
+  CONFIG.C_ASYNC_WAKEUP {3} \
+  CONFIG.C_AVOID_PRIMITIVES {0} \
+  CONFIG.C_BASE_VECTORS {0x0000000000000000} \
+  CONFIG.C_BRANCH_TARGET_CACHE_SIZE {0} \
+  CONFIG.C_DATA_SIZE {32} \
+  CONFIG.C_DCACHE_BASEADDR {0x0000000000000000} \
+  CONFIG.C_DCACHE_BYTE_SIZE {8192} \
+  CONFIG.C_DCACHE_DATA_WIDTH {0} \
+  CONFIG.C_DCACHE_FORCE_TAG_LUTRAM {0} \
+  CONFIG.C_DCACHE_HIGHADDR {0x000000003fffffff} \
+  CONFIG.C_DCACHE_LINE_LEN {4} \
+  CONFIG.C_DCACHE_USE_WRITEBACK {0} \
+  CONFIG.C_DCACHE_VICTIMS {0} \
+  CONFIG.C_DC_AXI_MON {0} \
+  CONFIG.C_DEBUG_COUNTER_WIDTH {64} \
+  CONFIG.C_DEBUG_ENABLED {1} \
+  CONFIG.C_DEBUG_EVENT_COUNTERS {0} \
+  CONFIG.C_DEBUG_EXTERNAL_TRACE {0} \
+  CONFIG.C_DEBUG_INTERFACE {0} \
+  CONFIG.C_DEBUG_LATENCY_COUNTERS {0} \
+  CONFIG.C_DEBUG_PROFILE_SIZE {0} \
+  CONFIG.C_DEBUG_TRACE_ASYNC_RESET {0} \
+  CONFIG.C_DEBUG_TRACE_SIZE {0} \
+  CONFIG.C_DP_AXI_MON {0} \
+  CONFIG.C_D_AXI {1} \
+  CONFIG.C_D_LMB {1} \
+  CONFIG.C_D_LMB_MON {0} \
+  CONFIG.C_D_LMB_PROTOCOL {0} \
+  CONFIG.C_ECC_USE_CE_EXCEPTION {0} \
+  CONFIG.C_EDGE_IS_POSITIVE {1} \
+  CONFIG.C_ENABLE_DISCRETE_PORTS {0} \
+  CONFIG.C_FAULT_TOLERANT {0} \
+  CONFIG.C_FREQ {100000000} \
+  CONFIG.C_FSL_EXCEPTION {0} \
+  CONFIG.C_FSL_LINKS {0} \
+  CONFIG.C_HARTID {0x0000000000000000} \
+  CONFIG.C_ICACHE_BASEADDR {0x0000000000000000} \
+  CONFIG.C_ICACHE_BYTE_SIZE {8192} \
+  CONFIG.C_ICACHE_DATA_WIDTH {0} \
+  CONFIG.C_ICACHE_FORCE_TAG_LUTRAM {0} \
+  CONFIG.C_ICACHE_HIGHADDR {0x000000003fffffff} \
+  CONFIG.C_ICACHE_LINE_LEN {4} \
+  CONFIG.C_ICACHE_STREAMS {0} \
+  CONFIG.C_ICACHE_VICTIMS {0} \
+  CONFIG.C_IC_AXI_MON {0} \
+  CONFIG.C_ILL_INSTR_EXCEPTION {2} \
+  CONFIG.C_IMPID {0x0000000000000001} \
+  CONFIG.C_IMPRECISE_EXCEPTIONS {0} \
+  CONFIG.C_INSTANCE {riscv} \
+  CONFIG.C_INTERCONNECT {2} \
+  CONFIG.C_INTERRUPT_IS_EDGE {0} \
+  CONFIG.C_INTERRUPT_MON {0} \
+  CONFIG.C_IP_AXI_MON {0} \
+  CONFIG.C_I_AXI {0} \
+  CONFIG.C_I_LMB {1} \
+  CONFIG.C_I_LMB_MON {0} \
+  CONFIG.C_I_LMB_PROTOCOL {0} \
+  CONFIG.C_LMB_DATA_SIZE {32} \
+  CONFIG.C_LOCKSTEP_SELECT {0} \
+  CONFIG.C_LOCKSTEP_SLAVE {0} \
+  CONFIG.C_M0_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_M0_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_M10_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_M10_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_M11_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_M11_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_M12_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_M12_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_M13_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_M13_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_M14_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_M14_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_M15_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_M15_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_M1_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_M1_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_M2_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_M2_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_M3_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_M3_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_M4_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_M4_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_M5_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_M5_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_M6_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_M6_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_M7_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_M7_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_M8_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_M8_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_M9_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_M9_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_MISALIGNED_EXCEPTIONS {1} \
+  CONFIG.C_MMU_PRIVILEGED_INSTR {0} \
+  CONFIG.C_M_AXI_DC_ADDR_WIDTH {32} \
+  CONFIG.C_M_AXI_DC_ARUSER_WIDTH {5} \
+  CONFIG.C_M_AXI_DC_AWUSER_WIDTH {5} \
+  CONFIG.C_M_AXI_DC_BUSER_WIDTH {1} \
+  CONFIG.C_M_AXI_DC_EXCLUSIVE_ACCESS {0} \
+  CONFIG.C_M_AXI_DC_RUSER_WIDTH {1} \
+  CONFIG.C_M_AXI_DC_THREAD_ID_WIDTH {1} \
+  CONFIG.C_M_AXI_DC_USER_SIGNALS {0} \
+  CONFIG.C_M_AXI_DC_USER_VALUE {31} \
+  CONFIG.C_M_AXI_DC_WUSER_WIDTH {1} \
+  CONFIG.C_M_AXI_DP_ADDR_WIDTH {32} \
+  CONFIG.C_M_AXI_DP_DATA_WIDTH {32} \
+  CONFIG.C_M_AXI_DP_EXCLUSIVE_ACCESS {0} \
+  CONFIG.C_M_AXI_DP_THREAD_ID_WIDTH {1} \
+  CONFIG.C_M_AXI_D_BUS_EXCEPTION {1} \
+  CONFIG.C_M_AXI_IC_ADDR_WIDTH {32} \
+  CONFIG.C_M_AXI_IC_ARUSER_WIDTH {5} \
+  CONFIG.C_M_AXI_IC_AWUSER_WIDTH {5} \
+  CONFIG.C_M_AXI_IC_BUSER_WIDTH {1} \
+  CONFIG.C_M_AXI_IC_RUSER_WIDTH {1} \
+  CONFIG.C_M_AXI_IC_THREAD_ID_WIDTH {1} \
+  CONFIG.C_M_AXI_IC_USER_SIGNALS {0} \
+  CONFIG.C_M_AXI_IC_USER_VALUE {31} \
+  CONFIG.C_M_AXI_IC_WUSER_WIDTH {1} \
+  CONFIG.C_M_AXI_IP_ADDR_WIDTH {32} \
+  CONFIG.C_M_AXI_IP_DATA_WIDTH {32} \
+  CONFIG.C_M_AXI_IP_THREAD_ID_WIDTH {1} \
+  CONFIG.C_M_AXI_I_BUS_EXCEPTION {1} \
+  CONFIG.C_NUMBER_OF_PC_BRK {1} \
+  CONFIG.C_NUMBER_OF_RD_ADDR_BRK {0} \
+  CONFIG.C_NUMBER_OF_WR_ADDR_BRK {0} \
+  CONFIG.C_NUM_SYNC_FF_CLK {2} \
+  CONFIG.C_NUM_SYNC_FF_CLK_DEBUG {2} \
+  CONFIG.C_NUM_SYNC_FF_CLK_IRQ {1} \
+  CONFIG.C_NUM_SYNC_FF_DBG_CLK {1} \
+  CONFIG.C_NUM_SYNC_FF_DBG_TRACE_CLK {2} \
+  CONFIG.C_OPTIMIZATION {0} \
+  CONFIG.C_PC_WIDTH {17} \
+  CONFIG.C_PMP_ENTRIES {0} \
+  CONFIG.C_PMP_GRANULARITY {2} \
+  CONFIG.C_S0_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_S0_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_S10_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_S10_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_S11_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_S11_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_S12_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_S12_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_S13_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_S13_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_S14_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_S14_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_S15_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_S15_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_S1_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_S1_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_S2_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_S2_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_S3_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_S3_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_S4_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_S4_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_S5_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_S5_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_S6_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_S6_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_S7_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_S7_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_S8_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_S8_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_S9_AXIS_DATA_WIDTH {32} \
+  CONFIG.C_S9_AXIS_PROTOCOL {GENERIC} \
+  CONFIG.C_S_AXI {0} \
+  CONFIG.C_TEMPORAL_DEPTH {0} \
+  CONFIG.C_TRACE {0} \
+  CONFIG.C_USE_ATOMIC {0} \
+  CONFIG.C_USE_BARREL {1} \
+  CONFIG.C_USE_BITMAN_A {0} \
+  CONFIG.C_USE_BITMAN_B {0} \
+  CONFIG.C_USE_BITMAN_C {0} \
+  CONFIG.C_USE_BITMAN_S {0} \
+  CONFIG.C_USE_BRANCH_TARGET_CACHE {0} \
+  CONFIG.C_USE_COMPRESSION {0} \
+  CONFIG.C_USE_CONFIG_RESET {0} \
+  CONFIG.C_USE_COUNTERS {1} \
+  CONFIG.C_USE_DCACHE {0} \
+  CONFIG.C_USE_EXTENDED_FSL_INSTR {0} \
+  CONFIG.C_USE_EXT_BRK {0} \
+  CONFIG.C_USE_EXT_NM_BRK {0} \
+  CONFIG.C_USE_FPU {0} \
+  CONFIG.C_USE_ICACHE {0} \
+  CONFIG.C_USE_INTERRUPT {0} \
+  CONFIG.C_USE_MMU {0} \
+  CONFIG.C_USE_MULDIV {0} \
+  CONFIG.C_USE_NON_SECURE {0} \
+  CONFIG.C_USE_SLEEP {0} \
+  CONFIG.Component_Name {design_1_visoin_robot_2_microblaze_riscv_0_0} \
+  CONFIG.DBG_INTR.PortWidth {1} \
+  CONFIG.DBG_INTR.SENSITIVITY {LEVEL_HIGH} \
+  CONFIG.DLMB.ADDR_WIDTH {32} \
+  CONFIG.DLMB.DATA_WIDTH {32} \
+  CONFIG.DLMB.PROTOCOL {STANDARD} \
+  CONFIG.DLMB.READ_WRITE_MODE {READ_WRITE} \
+  CONFIG.G_TEMPLATE_LIST {0} \
+  CONFIG.ILMB.ADDR_WIDTH {32} \
+  CONFIG.ILMB.DATA_WIDTH {32} \
+  CONFIG.ILMB.PROTOCOL {STANDARD} \
+  CONFIG.ILMB.READ_WRITE_MODE {READ_ONLY} \
+  CONFIG.INTERRUPT.LOW_LATENCY {0} \
+  CONFIG.INTERRUPT.SENSITIVITY {LEVEL_HIGH} \
+  CONFIG.M0_AXIS.CLK_DOMAIN {} \
+  CONFIG.M0_AXIS.FREQ_HZ {100000000} \
+  CONFIG.M0_AXIS.HAS_TKEEP {0} \
+  CONFIG.M0_AXIS.HAS_TLAST {0} \
+  CONFIG.M0_AXIS.HAS_TREADY {1} \
+  CONFIG.M0_AXIS.HAS_TSTRB {0} \
+  CONFIG.M0_AXIS.INSERT_VIP {0} \
+  CONFIG.M0_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.M0_AXIS.PHASE {0.0} \
+  CONFIG.M0_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.M0_AXIS.TDEST_WIDTH {0} \
+  CONFIG.M0_AXIS.TID_WIDTH {0} \
+  CONFIG.M0_AXIS.TUSER_WIDTH {0} \
+  CONFIG.M10_AXIS.CLK_DOMAIN {} \
+  CONFIG.M10_AXIS.FREQ_HZ {100000000} \
+  CONFIG.M10_AXIS.HAS_TKEEP {0} \
+  CONFIG.M10_AXIS.HAS_TLAST {0} \
+  CONFIG.M10_AXIS.HAS_TREADY {1} \
+  CONFIG.M10_AXIS.HAS_TSTRB {0} \
+  CONFIG.M10_AXIS.INSERT_VIP {0} \
+  CONFIG.M10_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.M10_AXIS.PHASE {0.0} \
+  CONFIG.M10_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.M10_AXIS.TDEST_WIDTH {0} \
+  CONFIG.M10_AXIS.TID_WIDTH {0} \
+  CONFIG.M10_AXIS.TUSER_WIDTH {0} \
+  CONFIG.M11_AXIS.CLK_DOMAIN {} \
+  CONFIG.M11_AXIS.FREQ_HZ {100000000} \
+  CONFIG.M11_AXIS.HAS_TKEEP {0} \
+  CONFIG.M11_AXIS.HAS_TLAST {0} \
+  CONFIG.M11_AXIS.HAS_TREADY {1} \
+  CONFIG.M11_AXIS.HAS_TSTRB {0} \
+  CONFIG.M11_AXIS.INSERT_VIP {0} \
+  CONFIG.M11_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.M11_AXIS.PHASE {0.0} \
+  CONFIG.M11_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.M11_AXIS.TDEST_WIDTH {0} \
+  CONFIG.M11_AXIS.TID_WIDTH {0} \
+  CONFIG.M11_AXIS.TUSER_WIDTH {0} \
+  CONFIG.M12_AXIS.CLK_DOMAIN {} \
+  CONFIG.M12_AXIS.FREQ_HZ {100000000} \
+  CONFIG.M12_AXIS.HAS_TKEEP {0} \
+  CONFIG.M12_AXIS.HAS_TLAST {0} \
+  CONFIG.M12_AXIS.HAS_TREADY {1} \
+  CONFIG.M12_AXIS.HAS_TSTRB {0} \
+  CONFIG.M12_AXIS.INSERT_VIP {0} \
+  CONFIG.M12_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.M12_AXIS.PHASE {0.0} \
+  CONFIG.M12_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.M12_AXIS.TDEST_WIDTH {0} \
+  CONFIG.M12_AXIS.TID_WIDTH {0} \
+  CONFIG.M12_AXIS.TUSER_WIDTH {0} \
+  CONFIG.M13_AXIS.CLK_DOMAIN {} \
+  CONFIG.M13_AXIS.FREQ_HZ {100000000} \
+  CONFIG.M13_AXIS.HAS_TKEEP {0} \
+  CONFIG.M13_AXIS.HAS_TLAST {0} \
+  CONFIG.M13_AXIS.HAS_TREADY {1} \
+  CONFIG.M13_AXIS.HAS_TSTRB {0} \
+  CONFIG.M13_AXIS.INSERT_VIP {0} \
+  CONFIG.M13_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.M13_AXIS.PHASE {0.0} \
+  CONFIG.M13_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.M13_AXIS.TDEST_WIDTH {0} \
+  CONFIG.M13_AXIS.TID_WIDTH {0} \
+  CONFIG.M13_AXIS.TUSER_WIDTH {0} \
+  CONFIG.M14_AXIS.CLK_DOMAIN {} \
+  CONFIG.M14_AXIS.FREQ_HZ {100000000} \
+  CONFIG.M14_AXIS.HAS_TKEEP {0} \
+  CONFIG.M14_AXIS.HAS_TLAST {0} \
+  CONFIG.M14_AXIS.HAS_TREADY {1} \
+  CONFIG.M14_AXIS.HAS_TSTRB {0} \
+  CONFIG.M14_AXIS.INSERT_VIP {0} \
+  CONFIG.M14_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.M14_AXIS.PHASE {0.0} \
+  CONFIG.M14_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.M14_AXIS.TDEST_WIDTH {0} \
+  CONFIG.M14_AXIS.TID_WIDTH {0} \
+  CONFIG.M14_AXIS.TUSER_WIDTH {0} \
+  CONFIG.M15_AXIS.CLK_DOMAIN {} \
+  CONFIG.M15_AXIS.FREQ_HZ {100000000} \
+  CONFIG.M15_AXIS.HAS_TKEEP {0} \
+  CONFIG.M15_AXIS.HAS_TLAST {0} \
+  CONFIG.M15_AXIS.HAS_TREADY {1} \
+  CONFIG.M15_AXIS.HAS_TSTRB {0} \
+  CONFIG.M15_AXIS.INSERT_VIP {0} \
+  CONFIG.M15_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.M15_AXIS.PHASE {0.0} \
+  CONFIG.M15_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.M15_AXIS.TDEST_WIDTH {0} \
+  CONFIG.M15_AXIS.TID_WIDTH {0} \
+  CONFIG.M15_AXIS.TUSER_WIDTH {0} \
+  CONFIG.M1_AXIS.CLK_DOMAIN {} \
+  CONFIG.M1_AXIS.FREQ_HZ {100000000} \
+  CONFIG.M1_AXIS.HAS_TKEEP {0} \
+  CONFIG.M1_AXIS.HAS_TLAST {0} \
+  CONFIG.M1_AXIS.HAS_TREADY {1} \
+  CONFIG.M1_AXIS.HAS_TSTRB {0} \
+  CONFIG.M1_AXIS.INSERT_VIP {0} \
+  CONFIG.M1_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.M1_AXIS.PHASE {0.0} \
+  CONFIG.M1_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.M1_AXIS.TDEST_WIDTH {0} \
+  CONFIG.M1_AXIS.TID_WIDTH {0} \
+  CONFIG.M1_AXIS.TUSER_WIDTH {0} \
+  CONFIG.M2_AXIS.CLK_DOMAIN {} \
+  CONFIG.M2_AXIS.FREQ_HZ {100000000} \
+  CONFIG.M2_AXIS.HAS_TKEEP {0} \
+  CONFIG.M2_AXIS.HAS_TLAST {0} \
+  CONFIG.M2_AXIS.HAS_TREADY {1} \
+  CONFIG.M2_AXIS.HAS_TSTRB {0} \
+  CONFIG.M2_AXIS.INSERT_VIP {0} \
+  CONFIG.M2_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.M2_AXIS.PHASE {0.0} \
+  CONFIG.M2_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.M2_AXIS.TDEST_WIDTH {0} \
+  CONFIG.M2_AXIS.TID_WIDTH {0} \
+  CONFIG.M2_AXIS.TUSER_WIDTH {0} \
+  CONFIG.M3_AXIS.CLK_DOMAIN {} \
+  CONFIG.M3_AXIS.FREQ_HZ {100000000} \
+  CONFIG.M3_AXIS.HAS_TKEEP {0} \
+  CONFIG.M3_AXIS.HAS_TLAST {0} \
+  CONFIG.M3_AXIS.HAS_TREADY {1} \
+  CONFIG.M3_AXIS.HAS_TSTRB {0} \
+  CONFIG.M3_AXIS.INSERT_VIP {0} \
+  CONFIG.M3_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.M3_AXIS.PHASE {0.0} \
+  CONFIG.M3_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.M3_AXIS.TDEST_WIDTH {0} \
+  CONFIG.M3_AXIS.TID_WIDTH {0} \
+  CONFIG.M3_AXIS.TUSER_WIDTH {0} \
+  CONFIG.M4_AXIS.CLK_DOMAIN {} \
+  CONFIG.M4_AXIS.FREQ_HZ {100000000} \
+  CONFIG.M4_AXIS.HAS_TKEEP {0} \
+  CONFIG.M4_AXIS.HAS_TLAST {0} \
+  CONFIG.M4_AXIS.HAS_TREADY {1} \
+  CONFIG.M4_AXIS.HAS_TSTRB {0} \
+  CONFIG.M4_AXIS.INSERT_VIP {0} \
+  CONFIG.M4_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.M4_AXIS.PHASE {0.0} \
+  CONFIG.M4_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.M4_AXIS.TDEST_WIDTH {0} \
+  CONFIG.M4_AXIS.TID_WIDTH {0} \
+  CONFIG.M4_AXIS.TUSER_WIDTH {0} \
+  CONFIG.M5_AXIS.CLK_DOMAIN {} \
+  CONFIG.M5_AXIS.FREQ_HZ {100000000} \
+  CONFIG.M5_AXIS.HAS_TKEEP {0} \
+  CONFIG.M5_AXIS.HAS_TLAST {0} \
+  CONFIG.M5_AXIS.HAS_TREADY {1} \
+  CONFIG.M5_AXIS.HAS_TSTRB {0} \
+  CONFIG.M5_AXIS.INSERT_VIP {0} \
+  CONFIG.M5_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.M5_AXIS.PHASE {0.0} \
+  CONFIG.M5_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.M5_AXIS.TDEST_WIDTH {0} \
+  CONFIG.M5_AXIS.TID_WIDTH {0} \
+  CONFIG.M5_AXIS.TUSER_WIDTH {0} \
+  CONFIG.M6_AXIS.CLK_DOMAIN {} \
+  CONFIG.M6_AXIS.FREQ_HZ {100000000} \
+  CONFIG.M6_AXIS.HAS_TKEEP {0} \
+  CONFIG.M6_AXIS.HAS_TLAST {0} \
+  CONFIG.M6_AXIS.HAS_TREADY {1} \
+  CONFIG.M6_AXIS.HAS_TSTRB {0} \
+  CONFIG.M6_AXIS.INSERT_VIP {0} \
+  CONFIG.M6_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.M6_AXIS.PHASE {0.0} \
+  CONFIG.M6_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.M6_AXIS.TDEST_WIDTH {0} \
+  CONFIG.M6_AXIS.TID_WIDTH {0} \
+  CONFIG.M6_AXIS.TUSER_WIDTH {0} \
+  CONFIG.M7_AXIS.CLK_DOMAIN {} \
+  CONFIG.M7_AXIS.FREQ_HZ {100000000} \
+  CONFIG.M7_AXIS.HAS_TKEEP {0} \
+  CONFIG.M7_AXIS.HAS_TLAST {0} \
+  CONFIG.M7_AXIS.HAS_TREADY {1} \
+  CONFIG.M7_AXIS.HAS_TSTRB {0} \
+  CONFIG.M7_AXIS.INSERT_VIP {0} \
+  CONFIG.M7_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.M7_AXIS.PHASE {0.0} \
+  CONFIG.M7_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.M7_AXIS.TDEST_WIDTH {0} \
+  CONFIG.M7_AXIS.TID_WIDTH {0} \
+  CONFIG.M7_AXIS.TUSER_WIDTH {0} \
+  CONFIG.M8_AXIS.CLK_DOMAIN {} \
+  CONFIG.M8_AXIS.FREQ_HZ {100000000} \
+  CONFIG.M8_AXIS.HAS_TKEEP {0} \
+  CONFIG.M8_AXIS.HAS_TLAST {0} \
+  CONFIG.M8_AXIS.HAS_TREADY {1} \
+  CONFIG.M8_AXIS.HAS_TSTRB {0} \
+  CONFIG.M8_AXIS.INSERT_VIP {0} \
+  CONFIG.M8_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.M8_AXIS.PHASE {0.0} \
+  CONFIG.M8_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.M8_AXIS.TDEST_WIDTH {0} \
+  CONFIG.M8_AXIS.TID_WIDTH {0} \
+  CONFIG.M8_AXIS.TUSER_WIDTH {0} \
+  CONFIG.M9_AXIS.CLK_DOMAIN {} \
+  CONFIG.M9_AXIS.FREQ_HZ {100000000} \
+  CONFIG.M9_AXIS.HAS_TKEEP {0} \
+  CONFIG.M9_AXIS.HAS_TLAST {0} \
+  CONFIG.M9_AXIS.HAS_TREADY {1} \
+  CONFIG.M9_AXIS.HAS_TSTRB {0} \
+  CONFIG.M9_AXIS.INSERT_VIP {0} \
+  CONFIG.M9_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.M9_AXIS.PHASE {0.0} \
+  CONFIG.M9_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.M9_AXIS.TDEST_WIDTH {0} \
+  CONFIG.M9_AXIS.TID_WIDTH {0} \
+  CONFIG.M9_AXIS.TUSER_WIDTH {0} \
+  CONFIG.MON_ACE_DC.ADDR_WIDTH {32} \
+  CONFIG.MON_ACE_DC.ARUSER_WIDTH {0} \
+  CONFIG.MON_ACE_DC.AWUSER_WIDTH {0} \
+  CONFIG.MON_ACE_DC.BUSER_WIDTH {0} \
+  CONFIG.MON_ACE_DC.CLK_DOMAIN {} \
+  CONFIG.MON_ACE_DC.DATA_WIDTH {32} \
+  CONFIG.MON_ACE_DC.FREQ_HZ {100000000} \
+  CONFIG.MON_ACE_DC.HAS_BRESP {1} \
+  CONFIG.MON_ACE_DC.HAS_BURST {1} \
+  CONFIG.MON_ACE_DC.HAS_CACHE {1} \
+  CONFIG.MON_ACE_DC.HAS_LOCK {1} \
+  CONFIG.MON_ACE_DC.HAS_PROT {1} \
+  CONFIG.MON_ACE_DC.HAS_QOS {1} \
+  CONFIG.MON_ACE_DC.HAS_REGION {1} \
+  CONFIG.MON_ACE_DC.HAS_RRESP {1} \
+  CONFIG.MON_ACE_DC.HAS_WSTRB {1} \
+  CONFIG.MON_ACE_DC.ID_WIDTH {1} \
+  CONFIG.MON_ACE_DC.MAX_BURST_LENGTH {4} \
+  CONFIG.MON_ACE_DC.NUM_READ_OUTSTANDING {2} \
+  CONFIG.MON_ACE_DC.NUM_READ_THREADS {1} \
+  CONFIG.MON_ACE_DC.NUM_WRITE_OUTSTANDING {32} \
+  CONFIG.MON_ACE_DC.NUM_WRITE_THREADS {1} \
+  CONFIG.MON_ACE_DC.PHASE {0.0} \
+  CONFIG.MON_ACE_DC.PROTOCOL {ACE4} \
+  CONFIG.MON_ACE_DC.READ_WRITE_MODE {READ_WRITE} \
+  CONFIG.MON_ACE_DC.RUSER_BITS_PER_BYTE {0} \
+  CONFIG.MON_ACE_DC.RUSER_WIDTH {0} \
+  CONFIG.MON_ACE_DC.SUPPORTS_NARROW_BURST {0} \
+  CONFIG.MON_ACE_DC.WUSER_BITS_PER_BYTE {0} \
+  CONFIG.MON_ACE_DC.WUSER_WIDTH {0} \
+  CONFIG.MON_ACE_IC.ADDR_WIDTH {32} \
+  CONFIG.MON_ACE_IC.ARUSER_WIDTH {0} \
+  CONFIG.MON_ACE_IC.AWUSER_WIDTH {0} \
+  CONFIG.MON_ACE_IC.BUSER_WIDTH {0} \
+  CONFIG.MON_ACE_IC.CLK_DOMAIN {} \
+  CONFIG.MON_ACE_IC.DATA_WIDTH {32} \
+  CONFIG.MON_ACE_IC.FREQ_HZ {100000000} \
+  CONFIG.MON_ACE_IC.HAS_BRESP {1} \
+  CONFIG.MON_ACE_IC.HAS_BURST {1} \
+  CONFIG.MON_ACE_IC.HAS_CACHE {1} \
+  CONFIG.MON_ACE_IC.HAS_LOCK {1} \
+  CONFIG.MON_ACE_IC.HAS_PROT {1} \
+  CONFIG.MON_ACE_IC.HAS_QOS {1} \
+  CONFIG.MON_ACE_IC.HAS_REGION {1} \
+  CONFIG.MON_ACE_IC.HAS_RRESP {1} \
+  CONFIG.MON_ACE_IC.HAS_WSTRB {1} \
+  CONFIG.MON_ACE_IC.ID_WIDTH {1} \
+  CONFIG.MON_ACE_IC.MAX_BURST_LENGTH {4} \
+  CONFIG.MON_ACE_IC.NUM_READ_OUTSTANDING {2} \
+  CONFIG.MON_ACE_IC.NUM_READ_THREADS {1} \
+  CONFIG.MON_ACE_IC.NUM_WRITE_OUTSTANDING {1} \
+  CONFIG.MON_ACE_IC.NUM_WRITE_THREADS {1} \
+  CONFIG.MON_ACE_IC.PHASE {0.0} \
+  CONFIG.MON_ACE_IC.PROTOCOL {ACE4} \
+  CONFIG.MON_ACE_IC.READ_WRITE_MODE {READ_ONLY} \
+  CONFIG.MON_ACE_IC.RUSER_BITS_PER_BYTE {0} \
+  CONFIG.MON_ACE_IC.RUSER_WIDTH {0} \
+  CONFIG.MON_ACE_IC.SUPPORTS_NARROW_BURST {0} \
+  CONFIG.MON_ACE_IC.WUSER_BITS_PER_BYTE {0} \
+  CONFIG.MON_ACE_IC.WUSER_WIDTH {0} \
+  CONFIG.MON_AXI_DC.ADDR_WIDTH {32} \
+  CONFIG.MON_AXI_DC.ARUSER_WIDTH {5} \
+  CONFIG.MON_AXI_DC.AWUSER_WIDTH {5} \
+  CONFIG.MON_AXI_DC.BUSER_WIDTH {0} \
+  CONFIG.MON_AXI_DC.CLK_DOMAIN {} \
+  CONFIG.MON_AXI_DC.DATA_WIDTH {32} \
+  CONFIG.MON_AXI_DC.FREQ_HZ {100000000} \
+  CONFIG.MON_AXI_DC.HAS_BRESP {1} \
+  CONFIG.MON_AXI_DC.HAS_BURST {1} \
+  CONFIG.MON_AXI_DC.HAS_CACHE {1} \
+  CONFIG.MON_AXI_DC.HAS_LOCK {1} \
+  CONFIG.MON_AXI_DC.HAS_PROT {1} \
+  CONFIG.MON_AXI_DC.HAS_QOS {1} \
+  CONFIG.MON_AXI_DC.HAS_REGION {1} \
+  CONFIG.MON_AXI_DC.HAS_RRESP {1} \
+  CONFIG.MON_AXI_DC.HAS_WSTRB {1} \
+  CONFIG.MON_AXI_DC.ID_WIDTH {0} \
+  CONFIG.MON_AXI_DC.INSERT_VIP {0} \
+  CONFIG.MON_AXI_DC.MAX_BURST_LENGTH {4} \
+  CONFIG.MON_AXI_DC.NUM_READ_OUTSTANDING {2} \
+  CONFIG.MON_AXI_DC.NUM_READ_THREADS {1} \
+  CONFIG.MON_AXI_DC.NUM_WRITE_OUTSTANDING {32} \
+  CONFIG.MON_AXI_DC.NUM_WRITE_THREADS {1} \
+  CONFIG.MON_AXI_DC.PHASE {0.0} \
+  CONFIG.MON_AXI_DC.PROTOCOL {AXI4} \
+  CONFIG.MON_AXI_DC.READ_WRITE_MODE {READ_WRITE} \
+  CONFIG.MON_AXI_DC.RUSER_BITS_PER_BYTE {0} \
+  CONFIG.MON_AXI_DC.RUSER_WIDTH {0} \
+  CONFIG.MON_AXI_DC.SUPPORTS_NARROW_BURST {0} \
+  CONFIG.MON_AXI_DC.WUSER_BITS_PER_BYTE {0} \
+  CONFIG.MON_AXI_DC.WUSER_WIDTH {0} \
+  CONFIG.MON_AXI_DP.ADDR_WIDTH {32} \
+  CONFIG.MON_AXI_DP.ARUSER_WIDTH {0} \
+  CONFIG.MON_AXI_DP.AWUSER_WIDTH {0} \
+  CONFIG.MON_AXI_DP.BUSER_WIDTH {0} \
+  CONFIG.MON_AXI_DP.CLK_DOMAIN {} \
+  CONFIG.MON_AXI_DP.DATA_WIDTH {32} \
+  CONFIG.MON_AXI_DP.FREQ_HZ {100000000} \
+  CONFIG.MON_AXI_DP.HAS_BRESP {1} \
+  CONFIG.MON_AXI_DP.HAS_BURST {0} \
+  CONFIG.MON_AXI_DP.HAS_CACHE {1} \
+  CONFIG.MON_AXI_DP.HAS_LOCK {1} \
+  CONFIG.MON_AXI_DP.HAS_PROT {1} \
+  CONFIG.MON_AXI_DP.HAS_QOS {1} \
+  CONFIG.MON_AXI_DP.HAS_REGION {1} \
+  CONFIG.MON_AXI_DP.HAS_RRESP {1} \
+  CONFIG.MON_AXI_DP.HAS_WSTRB {1} \
+  CONFIG.MON_AXI_DP.ID_WIDTH {0} \
+  CONFIG.MON_AXI_DP.INSERT_VIP {0} \
+  CONFIG.MON_AXI_DP.MAX_BURST_LENGTH {1} \
+  CONFIG.MON_AXI_DP.NUM_READ_OUTSTANDING {1} \
+  CONFIG.MON_AXI_DP.NUM_READ_THREADS {1} \
+  CONFIG.MON_AXI_DP.NUM_WRITE_OUTSTANDING {1} \
+  CONFIG.MON_AXI_DP.NUM_WRITE_THREADS {1} \
+  CONFIG.MON_AXI_DP.PHASE {0.0} \
+  CONFIG.MON_AXI_DP.PROTOCOL {AXI4LITE} \
+  CONFIG.MON_AXI_DP.READ_WRITE_MODE {READ_WRITE} \
+  CONFIG.MON_AXI_DP.RUSER_BITS_PER_BYTE {0} \
+  CONFIG.MON_AXI_DP.RUSER_WIDTH {0} \
+  CONFIG.MON_AXI_DP.SUPPORTS_NARROW_BURST {0} \
+  CONFIG.MON_AXI_DP.WUSER_BITS_PER_BYTE {0} \
+  CONFIG.MON_AXI_DP.WUSER_WIDTH {0} \
+  CONFIG.MON_AXI_IC.ADDR_WIDTH {32} \
+  CONFIG.MON_AXI_IC.ARUSER_WIDTH {5} \
+  CONFIG.MON_AXI_IC.AWUSER_WIDTH {5} \
+  CONFIG.MON_AXI_IC.BUSER_WIDTH {0} \
+  CONFIG.MON_AXI_IC.CLK_DOMAIN {} \
+  CONFIG.MON_AXI_IC.DATA_WIDTH {32} \
+  CONFIG.MON_AXI_IC.FREQ_HZ {100000000} \
+  CONFIG.MON_AXI_IC.HAS_BRESP {0} \
+  CONFIG.MON_AXI_IC.HAS_BURST {1} \
+  CONFIG.MON_AXI_IC.HAS_CACHE {1} \
+  CONFIG.MON_AXI_IC.HAS_LOCK {1} \
+  CONFIG.MON_AXI_IC.HAS_PROT {1} \
+  CONFIG.MON_AXI_IC.HAS_QOS {1} \
+  CONFIG.MON_AXI_IC.HAS_REGION {1} \
+  CONFIG.MON_AXI_IC.HAS_RRESP {1} \
+  CONFIG.MON_AXI_IC.HAS_WSTRB {0} \
+  CONFIG.MON_AXI_IC.ID_WIDTH {0} \
+  CONFIG.MON_AXI_IC.INSERT_VIP {0} \
+  CONFIG.MON_AXI_IC.MAX_BURST_LENGTH {4} \
+  CONFIG.MON_AXI_IC.NUM_READ_OUTSTANDING {2} \
+  CONFIG.MON_AXI_IC.NUM_READ_THREADS {1} \
+  CONFIG.MON_AXI_IC.NUM_WRITE_OUTSTANDING {1} \
+  CONFIG.MON_AXI_IC.NUM_WRITE_THREADS {1} \
+  CONFIG.MON_AXI_IC.PHASE {0.0} \
+  CONFIG.MON_AXI_IC.PROTOCOL {AXI4} \
+  CONFIG.MON_AXI_IC.READ_WRITE_MODE {READ_ONLY} \
+  CONFIG.MON_AXI_IC.RUSER_BITS_PER_BYTE {0} \
+  CONFIG.MON_AXI_IC.RUSER_WIDTH {0} \
+  CONFIG.MON_AXI_IC.SUPPORTS_NARROW_BURST {0} \
+  CONFIG.MON_AXI_IC.WUSER_BITS_PER_BYTE {0} \
+  CONFIG.MON_AXI_IC.WUSER_WIDTH {0} \
+  CONFIG.MON_AXI_IP.ADDR_WIDTH {32} \
+  CONFIG.MON_AXI_IP.ARUSER_WIDTH {0} \
+  CONFIG.MON_AXI_IP.AWUSER_WIDTH {0} \
+  CONFIG.MON_AXI_IP.BUSER_WIDTH {0} \
+  CONFIG.MON_AXI_IP.CLK_DOMAIN {} \
+  CONFIG.MON_AXI_IP.DATA_WIDTH {32} \
+  CONFIG.MON_AXI_IP.FREQ_HZ {100000000} \
+  CONFIG.MON_AXI_IP.HAS_BRESP {0} \
+  CONFIG.MON_AXI_IP.HAS_BURST {0} \
+  CONFIG.MON_AXI_IP.HAS_CACHE {1} \
+  CONFIG.MON_AXI_IP.HAS_LOCK {1} \
+  CONFIG.MON_AXI_IP.HAS_PROT {1} \
+  CONFIG.MON_AXI_IP.HAS_QOS {1} \
+  CONFIG.MON_AXI_IP.HAS_REGION {1} \
+  CONFIG.MON_AXI_IP.HAS_RRESP {1} \
+  CONFIG.MON_AXI_IP.HAS_WSTRB {0} \
+  CONFIG.MON_AXI_IP.ID_WIDTH {0} \
+  CONFIG.MON_AXI_IP.INSERT_VIP {0} \
+  CONFIG.MON_AXI_IP.MAX_BURST_LENGTH {1} \
+  CONFIG.MON_AXI_IP.NUM_READ_OUTSTANDING {1} \
+  CONFIG.MON_AXI_IP.NUM_READ_THREADS {1} \
+  CONFIG.MON_AXI_IP.NUM_WRITE_OUTSTANDING {1} \
+  CONFIG.MON_AXI_IP.NUM_WRITE_THREADS {1} \
+  CONFIG.MON_AXI_IP.PHASE {0.0} \
+  CONFIG.MON_AXI_IP.PROTOCOL {AXI4LITE} \
+  CONFIG.MON_AXI_IP.READ_WRITE_MODE {READ_ONLY} \
+  CONFIG.MON_AXI_IP.RUSER_BITS_PER_BYTE {0} \
+  CONFIG.MON_AXI_IP.RUSER_WIDTH {0} \
+  CONFIG.MON_AXI_IP.SUPPORTS_NARROW_BURST {0} \
+  CONFIG.MON_AXI_IP.WUSER_BITS_PER_BYTE {0} \
+  CONFIG.MON_AXI_IP.WUSER_WIDTH {0} \
+  CONFIG.MON_DLMB.ADDR_WIDTH {32} \
+  CONFIG.MON_DLMB.DATA_WIDTH {32} \
+  CONFIG.MON_DLMB.PROTOCOL {STANDARD} \
+  CONFIG.MON_DLMB.READ_WRITE_MODE {READ_WRITE} \
+  CONFIG.MON_ILMB.ADDR_WIDTH {32} \
+  CONFIG.MON_ILMB.DATA_WIDTH {32} \
+  CONFIG.MON_ILMB.PROTOCOL {STANDARD} \
+  CONFIG.MON_ILMB.READ_WRITE_MODE {READ_ONLY} \
+  CONFIG.MON_INTERRUPT.LOW_LATENCY {0} \
+  CONFIG.MON_INTERRUPT.SENSITIVITY {LEVEL_HIGH} \
+  CONFIG.M_ACE_DC.ADDR_WIDTH {32} \
+  CONFIG.M_ACE_DC.ARUSER_WIDTH {0} \
+  CONFIG.M_ACE_DC.AWUSER_WIDTH {0} \
+  CONFIG.M_ACE_DC.BUSER_WIDTH {0} \
+  CONFIG.M_ACE_DC.CLK_DOMAIN {} \
+  CONFIG.M_ACE_DC.DATA_WIDTH {32} \
+  CONFIG.M_ACE_DC.FREQ_HZ {100000000} \
+  CONFIG.M_ACE_DC.HAS_BRESP {1} \
+  CONFIG.M_ACE_DC.HAS_BURST {1} \
+  CONFIG.M_ACE_DC.HAS_CACHE {1} \
+  CONFIG.M_ACE_DC.HAS_LOCK {1} \
+  CONFIG.M_ACE_DC.HAS_PROT {1} \
+  CONFIG.M_ACE_DC.HAS_QOS {1} \
+  CONFIG.M_ACE_DC.HAS_REGION {1} \
+  CONFIG.M_ACE_DC.HAS_RRESP {1} \
+  CONFIG.M_ACE_DC.HAS_WSTRB {1} \
+  CONFIG.M_ACE_DC.ID_WIDTH {1} \
+  CONFIG.M_ACE_DC.MAX_BURST_LENGTH {4} \
+  CONFIG.M_ACE_DC.NUM_READ_OUTSTANDING {2} \
+  CONFIG.M_ACE_DC.NUM_READ_THREADS {1} \
+  CONFIG.M_ACE_DC.NUM_WRITE_OUTSTANDING {32} \
+  CONFIG.M_ACE_DC.NUM_WRITE_THREADS {1} \
+  CONFIG.M_ACE_DC.PHASE {0.0} \
+  CONFIG.M_ACE_DC.PROTOCOL {ACE4} \
+  CONFIG.M_ACE_DC.READ_WRITE_MODE {READ_WRITE} \
+  CONFIG.M_ACE_DC.RUSER_BITS_PER_BYTE {0} \
+  CONFIG.M_ACE_DC.RUSER_WIDTH {0} \
+  CONFIG.M_ACE_DC.SUPPORTS_NARROW_BURST {0} \
+  CONFIG.M_ACE_DC.WUSER_BITS_PER_BYTE {0} \
+  CONFIG.M_ACE_DC.WUSER_WIDTH {0} \
+  CONFIG.M_ACE_IC.ADDR_WIDTH {32} \
+  CONFIG.M_ACE_IC.ARUSER_WIDTH {0} \
+  CONFIG.M_ACE_IC.AWUSER_WIDTH {0} \
+  CONFIG.M_ACE_IC.BUSER_WIDTH {0} \
+  CONFIG.M_ACE_IC.CLK_DOMAIN {} \
+  CONFIG.M_ACE_IC.DATA_WIDTH {32} \
+  CONFIG.M_ACE_IC.FREQ_HZ {100000000} \
+  CONFIG.M_ACE_IC.HAS_BRESP {1} \
+  CONFIG.M_ACE_IC.HAS_BURST {1} \
+  CONFIG.M_ACE_IC.HAS_CACHE {1} \
+  CONFIG.M_ACE_IC.HAS_LOCK {1} \
+  CONFIG.M_ACE_IC.HAS_PROT {1} \
+  CONFIG.M_ACE_IC.HAS_QOS {1} \
+  CONFIG.M_ACE_IC.HAS_REGION {1} \
+  CONFIG.M_ACE_IC.HAS_RRESP {1} \
+  CONFIG.M_ACE_IC.HAS_WSTRB {1} \
+  CONFIG.M_ACE_IC.ID_WIDTH {1} \
+  CONFIG.M_ACE_IC.MAX_BURST_LENGTH {4} \
+  CONFIG.M_ACE_IC.NUM_READ_OUTSTANDING {2} \
+  CONFIG.M_ACE_IC.NUM_READ_THREADS {1} \
+  CONFIG.M_ACE_IC.NUM_WRITE_OUTSTANDING {1} \
+  CONFIG.M_ACE_IC.NUM_WRITE_THREADS {1} \
+  CONFIG.M_ACE_IC.PHASE {0.0} \
+  CONFIG.M_ACE_IC.PROTOCOL {ACE4} \
+  CONFIG.M_ACE_IC.READ_WRITE_MODE {READ_ONLY} \
+  CONFIG.M_ACE_IC.RUSER_BITS_PER_BYTE {0} \
+  CONFIG.M_ACE_IC.RUSER_WIDTH {0} \
+  CONFIG.M_ACE_IC.SUPPORTS_NARROW_BURST {0} \
+  CONFIG.M_ACE_IC.WUSER_BITS_PER_BYTE {0} \
+  CONFIG.M_ACE_IC.WUSER_WIDTH {0} \
+  CONFIG.M_AXI_DC.ADDR_WIDTH {32} \
+  CONFIG.M_AXI_DC.ARUSER_WIDTH {5} \
+  CONFIG.M_AXI_DC.AWUSER_WIDTH {5} \
+  CONFIG.M_AXI_DC.BUSER_WIDTH {0} \
+  CONFIG.M_AXI_DC.CLK_DOMAIN {} \
+  CONFIG.M_AXI_DC.DATA_WIDTH {32} \
+  CONFIG.M_AXI_DC.FREQ_HZ {100000000} \
+  CONFIG.M_AXI_DC.HAS_BRESP {1} \
+  CONFIG.M_AXI_DC.HAS_BURST {1} \
+  CONFIG.M_AXI_DC.HAS_CACHE {1} \
+  CONFIG.M_AXI_DC.HAS_LOCK {1} \
+  CONFIG.M_AXI_DC.HAS_PROT {1} \
+  CONFIG.M_AXI_DC.HAS_QOS {1} \
+  CONFIG.M_AXI_DC.HAS_REGION {1} \
+  CONFIG.M_AXI_DC.HAS_RRESP {1} \
+  CONFIG.M_AXI_DC.HAS_WSTRB {1} \
+  CONFIG.M_AXI_DC.ID_WIDTH {0} \
+  CONFIG.M_AXI_DC.INSERT_VIP {0} \
+  CONFIG.M_AXI_DC.MAX_BURST_LENGTH {4} \
+  CONFIG.M_AXI_DC.NUM_READ_OUTSTANDING {2} \
+  CONFIG.M_AXI_DC.NUM_READ_THREADS {1} \
+  CONFIG.M_AXI_DC.NUM_WRITE_OUTSTANDING {32} \
+  CONFIG.M_AXI_DC.NUM_WRITE_THREADS {1} \
+  CONFIG.M_AXI_DC.PHASE {0.0} \
+  CONFIG.M_AXI_DC.PROTOCOL {AXI4} \
+  CONFIG.M_AXI_DC.READ_WRITE_MODE {READ_WRITE} \
+  CONFIG.M_AXI_DC.RUSER_BITS_PER_BYTE {0} \
+  CONFIG.M_AXI_DC.RUSER_WIDTH {0} \
+  CONFIG.M_AXI_DC.SUPPORTS_NARROW_BURST {0} \
+  CONFIG.M_AXI_DC.WUSER_BITS_PER_BYTE {0} \
+  CONFIG.M_AXI_DC.WUSER_WIDTH {0} \
+  CONFIG.M_AXI_DP.ADDR_WIDTH {32} \
+  CONFIG.M_AXI_DP.ARUSER_WIDTH {0} \
+  CONFIG.M_AXI_DP.AWUSER_WIDTH {0} \
+  CONFIG.M_AXI_DP.BUSER_WIDTH {0} \
+  CONFIG.M_AXI_DP.CLK_DOMAIN {/clk_wiz_clk_out1} \
+  CONFIG.M_AXI_DP.DATA_WIDTH {32} \
+  CONFIG.M_AXI_DP.FREQ_HZ {100000000} \
+  CONFIG.M_AXI_DP.HAS_BRESP {1} \
+  CONFIG.M_AXI_DP.HAS_BURST {0} \
+  CONFIG.M_AXI_DP.HAS_CACHE {0} \
+  CONFIG.M_AXI_DP.HAS_LOCK {0} \
+  CONFIG.M_AXI_DP.HAS_PROT {1} \
+  CONFIG.M_AXI_DP.HAS_QOS {0} \
+  CONFIG.M_AXI_DP.HAS_REGION {0} \
+  CONFIG.M_AXI_DP.HAS_RRESP {1} \
+  CONFIG.M_AXI_DP.HAS_WSTRB {1} \
+  CONFIG.M_AXI_DP.ID_WIDTH {0} \
+  CONFIG.M_AXI_DP.INSERT_VIP {0} \
+  CONFIG.M_AXI_DP.MAX_BURST_LENGTH {1} \
+  CONFIG.M_AXI_DP.NUM_READ_OUTSTANDING {1} \
+  CONFIG.M_AXI_DP.NUM_READ_THREADS {1} \
+  CONFIG.M_AXI_DP.NUM_WRITE_OUTSTANDING {1} \
+  CONFIG.M_AXI_DP.NUM_WRITE_THREADS {1} \
+  CONFIG.M_AXI_DP.PHASE {0.0} \
+  CONFIG.M_AXI_DP.PROTOCOL {AXI4LITE} \
+  CONFIG.M_AXI_DP.READ_WRITE_MODE {READ_WRITE} \
+  CONFIG.M_AXI_DP.RUSER_BITS_PER_BYTE {0} \
+  CONFIG.M_AXI_DP.RUSER_WIDTH {0} \
+  CONFIG.M_AXI_DP.SUPPORTS_NARROW_BURST {0} \
+  CONFIG.M_AXI_DP.WUSER_BITS_PER_BYTE {0} \
+  CONFIG.M_AXI_DP.WUSER_WIDTH {0} \
+  CONFIG.M_AXI_IC.ADDR_WIDTH {32} \
+  CONFIG.M_AXI_IC.ARUSER_WIDTH {5} \
+  CONFIG.M_AXI_IC.AWUSER_WIDTH {5} \
+  CONFIG.M_AXI_IC.BUSER_WIDTH {0} \
+  CONFIG.M_AXI_IC.CLK_DOMAIN {} \
+  CONFIG.M_AXI_IC.DATA_WIDTH {32} \
+  CONFIG.M_AXI_IC.FREQ_HZ {100000000} \
+  CONFIG.M_AXI_IC.HAS_BRESP {0} \
+  CONFIG.M_AXI_IC.HAS_BURST {1} \
+  CONFIG.M_AXI_IC.HAS_CACHE {1} \
+  CONFIG.M_AXI_IC.HAS_LOCK {1} \
+  CONFIG.M_AXI_IC.HAS_PROT {1} \
+  CONFIG.M_AXI_IC.HAS_QOS {1} \
+  CONFIG.M_AXI_IC.HAS_REGION {1} \
+  CONFIG.M_AXI_IC.HAS_RRESP {1} \
+  CONFIG.M_AXI_IC.HAS_WSTRB {0} \
+  CONFIG.M_AXI_IC.ID_WIDTH {0} \
+  CONFIG.M_AXI_IC.INSERT_VIP {0} \
+  CONFIG.M_AXI_IC.MAX_BURST_LENGTH {4} \
+  CONFIG.M_AXI_IC.NUM_READ_OUTSTANDING {2} \
+  CONFIG.M_AXI_IC.NUM_READ_THREADS {1} \
+  CONFIG.M_AXI_IC.NUM_WRITE_OUTSTANDING {1} \
+  CONFIG.M_AXI_IC.NUM_WRITE_THREADS {1} \
+  CONFIG.M_AXI_IC.PHASE {0.0} \
+  CONFIG.M_AXI_IC.PROTOCOL {AXI4} \
+  CONFIG.M_AXI_IC.READ_WRITE_MODE {READ_ONLY} \
+  CONFIG.M_AXI_IC.RUSER_BITS_PER_BYTE {0} \
+  CONFIG.M_AXI_IC.RUSER_WIDTH {0} \
+  CONFIG.M_AXI_IC.SUPPORTS_NARROW_BURST {0} \
+  CONFIG.M_AXI_IC.WUSER_BITS_PER_BYTE {0} \
+  CONFIG.M_AXI_IC.WUSER_WIDTH {0} \
+  CONFIG.M_AXI_IP.ADDR_WIDTH {32} \
+  CONFIG.M_AXI_IP.ARUSER_WIDTH {0} \
+  CONFIG.M_AXI_IP.AWUSER_WIDTH {0} \
+  CONFIG.M_AXI_IP.BUSER_WIDTH {0} \
+  CONFIG.M_AXI_IP.CLK_DOMAIN {} \
+  CONFIG.M_AXI_IP.DATA_WIDTH {32} \
+  CONFIG.M_AXI_IP.FREQ_HZ {100000000} \
+  CONFIG.M_AXI_IP.HAS_BRESP {0} \
+  CONFIG.M_AXI_IP.HAS_BURST {0} \
+  CONFIG.M_AXI_IP.HAS_CACHE {1} \
+  CONFIG.M_AXI_IP.HAS_LOCK {1} \
+  CONFIG.M_AXI_IP.HAS_PROT {1} \
+  CONFIG.M_AXI_IP.HAS_QOS {1} \
+  CONFIG.M_AXI_IP.HAS_REGION {1} \
+  CONFIG.M_AXI_IP.HAS_RRESP {1} \
+  CONFIG.M_AXI_IP.HAS_WSTRB {0} \
+  CONFIG.M_AXI_IP.ID_WIDTH {0} \
+  CONFIG.M_AXI_IP.INSERT_VIP {0} \
+  CONFIG.M_AXI_IP.MAX_BURST_LENGTH {1} \
+  CONFIG.M_AXI_IP.NUM_READ_OUTSTANDING {1} \
+  CONFIG.M_AXI_IP.NUM_READ_THREADS {1} \
+  CONFIG.M_AXI_IP.NUM_WRITE_OUTSTANDING {1} \
+  CONFIG.M_AXI_IP.NUM_WRITE_THREADS {1} \
+  CONFIG.M_AXI_IP.PHASE {0.0} \
+  CONFIG.M_AXI_IP.PROTOCOL {AXI4LITE} \
+  CONFIG.M_AXI_IP.READ_WRITE_MODE {READ_ONLY} \
+  CONFIG.M_AXI_IP.RUSER_BITS_PER_BYTE {0} \
+  CONFIG.M_AXI_IP.RUSER_WIDTH {0} \
+  CONFIG.M_AXI_IP.SUPPORTS_NARROW_BURST {0} \
+  CONFIG.M_AXI_IP.WUSER_BITS_PER_BYTE {0} \
+  CONFIG.M_AXI_IP.WUSER_WIDTH {0} \
+  CONFIG.RST.DEBUG_ARESETN.INSERT_VIP {0} \
+  CONFIG.RST.DEBUG_ARESETN.POLARITY {ACTIVE_LOW} \
+  CONFIG.RST.RESET.INSERT_VIP {0} \
+  CONFIG.RST.RESET.POLARITY {ACTIVE_HIGH} \
+  CONFIG.RST.RESET.TYPE {PROCESSOR} \
+  CONFIG.S0_AXIS.CLK_DOMAIN {} \
+  CONFIG.S0_AXIS.FREQ_HZ {100000000} \
+  CONFIG.S0_AXIS.HAS_TKEEP {0} \
+  CONFIG.S0_AXIS.HAS_TLAST {0} \
+  CONFIG.S0_AXIS.HAS_TREADY {1} \
+  CONFIG.S0_AXIS.HAS_TSTRB {0} \
+  CONFIG.S0_AXIS.INSERT_VIP {0} \
+  CONFIG.S0_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.S0_AXIS.PHASE {0.0} \
+  CONFIG.S0_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.S0_AXIS.TDEST_WIDTH {0} \
+  CONFIG.S0_AXIS.TID_WIDTH {0} \
+  CONFIG.S0_AXIS.TUSER_WIDTH {0} \
+  CONFIG.S10_AXIS.CLK_DOMAIN {} \
+  CONFIG.S10_AXIS.FREQ_HZ {100000000} \
+  CONFIG.S10_AXIS.HAS_TKEEP {0} \
+  CONFIG.S10_AXIS.HAS_TLAST {0} \
+  CONFIG.S10_AXIS.HAS_TREADY {1} \
+  CONFIG.S10_AXIS.HAS_TSTRB {0} \
+  CONFIG.S10_AXIS.INSERT_VIP {0} \
+  CONFIG.S10_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.S10_AXIS.PHASE {0.0} \
+  CONFIG.S10_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.S10_AXIS.TDEST_WIDTH {0} \
+  CONFIG.S10_AXIS.TID_WIDTH {0} \
+  CONFIG.S10_AXIS.TUSER_WIDTH {0} \
+  CONFIG.S11_AXIS.CLK_DOMAIN {} \
+  CONFIG.S11_AXIS.FREQ_HZ {100000000} \
+  CONFIG.S11_AXIS.HAS_TKEEP {0} \
+  CONFIG.S11_AXIS.HAS_TLAST {0} \
+  CONFIG.S11_AXIS.HAS_TREADY {1} \
+  CONFIG.S11_AXIS.HAS_TSTRB {0} \
+  CONFIG.S11_AXIS.INSERT_VIP {0} \
+  CONFIG.S11_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.S11_AXIS.PHASE {0.0} \
+  CONFIG.S11_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.S11_AXIS.TDEST_WIDTH {0} \
+  CONFIG.S11_AXIS.TID_WIDTH {0} \
+  CONFIG.S11_AXIS.TUSER_WIDTH {0} \
+  CONFIG.S12_AXIS.CLK_DOMAIN {} \
+  CONFIG.S12_AXIS.FREQ_HZ {100000000} \
+  CONFIG.S12_AXIS.HAS_TKEEP {0} \
+  CONFIG.S12_AXIS.HAS_TLAST {0} \
+  CONFIG.S12_AXIS.HAS_TREADY {1} \
+  CONFIG.S12_AXIS.HAS_TSTRB {0} \
+  CONFIG.S12_AXIS.INSERT_VIP {0} \
+  CONFIG.S12_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.S12_AXIS.PHASE {0.0} \
+  CONFIG.S12_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.S12_AXIS.TDEST_WIDTH {0} \
+  CONFIG.S12_AXIS.TID_WIDTH {0} \
+  CONFIG.S12_AXIS.TUSER_WIDTH {0} \
+  CONFIG.S13_AXIS.CLK_DOMAIN {} \
+  CONFIG.S13_AXIS.FREQ_HZ {100000000} \
+  CONFIG.S13_AXIS.HAS_TKEEP {0} \
+  CONFIG.S13_AXIS.HAS_TLAST {0} \
+  CONFIG.S13_AXIS.HAS_TREADY {1} \
+  CONFIG.S13_AXIS.HAS_TSTRB {0} \
+  CONFIG.S13_AXIS.INSERT_VIP {0} \
+  CONFIG.S13_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.S13_AXIS.PHASE {0.0} \
+  CONFIG.S13_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.S13_AXIS.TDEST_WIDTH {0} \
+  CONFIG.S13_AXIS.TID_WIDTH {0} \
+  CONFIG.S13_AXIS.TUSER_WIDTH {0} \
+  CONFIG.S14_AXIS.CLK_DOMAIN {} \
+  CONFIG.S14_AXIS.FREQ_HZ {100000000} \
+  CONFIG.S14_AXIS.HAS_TKEEP {0} \
+  CONFIG.S14_AXIS.HAS_TLAST {0} \
+  CONFIG.S14_AXIS.HAS_TREADY {1} \
+  CONFIG.S14_AXIS.HAS_TSTRB {0} \
+  CONFIG.S14_AXIS.INSERT_VIP {0} \
+  CONFIG.S14_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.S14_AXIS.PHASE {0.0} \
+  CONFIG.S14_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.S14_AXIS.TDEST_WIDTH {0} \
+  CONFIG.S14_AXIS.TID_WIDTH {0} \
+  CONFIG.S14_AXIS.TUSER_WIDTH {0} \
+  CONFIG.S15_AXIS.CLK_DOMAIN {} \
+  CONFIG.S15_AXIS.FREQ_HZ {100000000} \
+  CONFIG.S15_AXIS.HAS_TKEEP {0} \
+  CONFIG.S15_AXIS.HAS_TLAST {0} \
+  CONFIG.S15_AXIS.HAS_TREADY {1} \
+  CONFIG.S15_AXIS.HAS_TSTRB {0} \
+  CONFIG.S15_AXIS.INSERT_VIP {0} \
+  CONFIG.S15_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.S15_AXIS.PHASE {0.0} \
+  CONFIG.S15_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.S15_AXIS.TDEST_WIDTH {0} \
+  CONFIG.S15_AXIS.TID_WIDTH {0} \
+  CONFIG.S15_AXIS.TUSER_WIDTH {0} \
+  CONFIG.S1_AXIS.CLK_DOMAIN {} \
+  CONFIG.S1_AXIS.FREQ_HZ {100000000} \
+  CONFIG.S1_AXIS.HAS_TKEEP {0} \
+  CONFIG.S1_AXIS.HAS_TLAST {0} \
+  CONFIG.S1_AXIS.HAS_TREADY {1} \
+  CONFIG.S1_AXIS.HAS_TSTRB {0} \
+  CONFIG.S1_AXIS.INSERT_VIP {0} \
+  CONFIG.S1_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.S1_AXIS.PHASE {0.0} \
+  CONFIG.S1_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.S1_AXIS.TDEST_WIDTH {0} \
+  CONFIG.S1_AXIS.TID_WIDTH {0} \
+  CONFIG.S1_AXIS.TUSER_WIDTH {0} \
+  CONFIG.S2_AXIS.CLK_DOMAIN {} \
+  CONFIG.S2_AXIS.FREQ_HZ {100000000} \
+  CONFIG.S2_AXIS.HAS_TKEEP {0} \
+  CONFIG.S2_AXIS.HAS_TLAST {0} \
+  CONFIG.S2_AXIS.HAS_TREADY {1} \
+  CONFIG.S2_AXIS.HAS_TSTRB {0} \
+  CONFIG.S2_AXIS.INSERT_VIP {0} \
+  CONFIG.S2_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.S2_AXIS.PHASE {0.0} \
+  CONFIG.S2_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.S2_AXIS.TDEST_WIDTH {0} \
+  CONFIG.S2_AXIS.TID_WIDTH {0} \
+  CONFIG.S2_AXIS.TUSER_WIDTH {0} \
+  CONFIG.S3_AXIS.CLK_DOMAIN {} \
+  CONFIG.S3_AXIS.FREQ_HZ {100000000} \
+  CONFIG.S3_AXIS.HAS_TKEEP {0} \
+  CONFIG.S3_AXIS.HAS_TLAST {0} \
+  CONFIG.S3_AXIS.HAS_TREADY {1} \
+  CONFIG.S3_AXIS.HAS_TSTRB {0} \
+  CONFIG.S3_AXIS.INSERT_VIP {0} \
+  CONFIG.S3_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.S3_AXIS.PHASE {0.0} \
+  CONFIG.S3_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.S3_AXIS.TDEST_WIDTH {0} \
+  CONFIG.S3_AXIS.TID_WIDTH {0} \
+  CONFIG.S3_AXIS.TUSER_WIDTH {0} \
+  CONFIG.S4_AXIS.CLK_DOMAIN {} \
+  CONFIG.S4_AXIS.FREQ_HZ {100000000} \
+  CONFIG.S4_AXIS.HAS_TKEEP {0} \
+  CONFIG.S4_AXIS.HAS_TLAST {0} \
+  CONFIG.S4_AXIS.HAS_TREADY {1} \
+  CONFIG.S4_AXIS.HAS_TSTRB {0} \
+  CONFIG.S4_AXIS.INSERT_VIP {0} \
+  CONFIG.S4_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.S4_AXIS.PHASE {0.0} \
+  CONFIG.S4_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.S4_AXIS.TDEST_WIDTH {0} \
+  CONFIG.S4_AXIS.TID_WIDTH {0} \
+  CONFIG.S4_AXIS.TUSER_WIDTH {0} \
+  CONFIG.S5_AXIS.CLK_DOMAIN {} \
+  CONFIG.S5_AXIS.FREQ_HZ {100000000} \
+  CONFIG.S5_AXIS.HAS_TKEEP {0} \
+  CONFIG.S5_AXIS.HAS_TLAST {0} \
+  CONFIG.S5_AXIS.HAS_TREADY {1} \
+  CONFIG.S5_AXIS.HAS_TSTRB {0} \
+  CONFIG.S5_AXIS.INSERT_VIP {0} \
+  CONFIG.S5_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.S5_AXIS.PHASE {0.0} \
+  CONFIG.S5_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.S5_AXIS.TDEST_WIDTH {0} \
+  CONFIG.S5_AXIS.TID_WIDTH {0} \
+  CONFIG.S5_AXIS.TUSER_WIDTH {0} \
+  CONFIG.S6_AXIS.CLK_DOMAIN {} \
+  CONFIG.S6_AXIS.FREQ_HZ {100000000} \
+  CONFIG.S6_AXIS.HAS_TKEEP {0} \
+  CONFIG.S6_AXIS.HAS_TLAST {0} \
+  CONFIG.S6_AXIS.HAS_TREADY {1} \
+  CONFIG.S6_AXIS.HAS_TSTRB {0} \
+  CONFIG.S6_AXIS.INSERT_VIP {0} \
+  CONFIG.S6_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.S6_AXIS.PHASE {0.0} \
+  CONFIG.S6_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.S6_AXIS.TDEST_WIDTH {0} \
+  CONFIG.S6_AXIS.TID_WIDTH {0} \
+  CONFIG.S6_AXIS.TUSER_WIDTH {0} \
+  CONFIG.S7_AXIS.CLK_DOMAIN {} \
+  CONFIG.S7_AXIS.FREQ_HZ {100000000} \
+  CONFIG.S7_AXIS.HAS_TKEEP {0} \
+  CONFIG.S7_AXIS.HAS_TLAST {0} \
+  CONFIG.S7_AXIS.HAS_TREADY {1} \
+  CONFIG.S7_AXIS.HAS_TSTRB {0} \
+  CONFIG.S7_AXIS.INSERT_VIP {0} \
+  CONFIG.S7_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.S7_AXIS.PHASE {0.0} \
+  CONFIG.S7_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.S7_AXIS.TDEST_WIDTH {0} \
+  CONFIG.S7_AXIS.TID_WIDTH {0} \
+  CONFIG.S7_AXIS.TUSER_WIDTH {0} \
+  CONFIG.S8_AXIS.CLK_DOMAIN {} \
+  CONFIG.S8_AXIS.FREQ_HZ {100000000} \
+  CONFIG.S8_AXIS.HAS_TKEEP {0} \
+  CONFIG.S8_AXIS.HAS_TLAST {0} \
+  CONFIG.S8_AXIS.HAS_TREADY {1} \
+  CONFIG.S8_AXIS.HAS_TSTRB {0} \
+  CONFIG.S8_AXIS.INSERT_VIP {0} \
+  CONFIG.S8_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.S8_AXIS.PHASE {0.0} \
+  CONFIG.S8_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.S8_AXIS.TDEST_WIDTH {0} \
+  CONFIG.S8_AXIS.TID_WIDTH {0} \
+  CONFIG.S8_AXIS.TUSER_WIDTH {0} \
+  CONFIG.S9_AXIS.CLK_DOMAIN {} \
+  CONFIG.S9_AXIS.FREQ_HZ {100000000} \
+  CONFIG.S9_AXIS.HAS_TKEEP {0} \
+  CONFIG.S9_AXIS.HAS_TLAST {0} \
+  CONFIG.S9_AXIS.HAS_TREADY {1} \
+  CONFIG.S9_AXIS.HAS_TSTRB {0} \
+  CONFIG.S9_AXIS.INSERT_VIP {0} \
+  CONFIG.S9_AXIS.LAYERED_METADATA {undef} \
+  CONFIG.S9_AXIS.PHASE {0.0} \
+  CONFIG.S9_AXIS.TDATA_NUM_BYTES {1} \
+  CONFIG.S9_AXIS.TDEST_WIDTH {0} \
+  CONFIG.S9_AXIS.TID_WIDTH {0} \
+  CONFIG.S9_AXIS.TUSER_WIDTH {0} \
+  CONFIG.S_AXI.ADDR_WIDTH {32} \
+  CONFIG.S_AXI.ARUSER_WIDTH {0} \
+  CONFIG.S_AXI.AWUSER_WIDTH {0} \
+  CONFIG.S_AXI.BUSER_WIDTH {0} \
+  CONFIG.S_AXI.CLK_DOMAIN {} \
+  CONFIG.S_AXI.DATA_WIDTH {32} \
+  CONFIG.S_AXI.FREQ_HZ {100000000} \
+  CONFIG.S_AXI.HAS_BRESP {1} \
+  CONFIG.S_AXI.HAS_BURST {1} \
+  CONFIG.S_AXI.HAS_CACHE {1} \
+  CONFIG.S_AXI.HAS_LOCK {1} \
+  CONFIG.S_AXI.HAS_PROT {1} \
+  CONFIG.S_AXI.HAS_QOS {1} \
+  CONFIG.S_AXI.HAS_REGION {1} \
+  CONFIG.S_AXI.HAS_RRESP {1} \
+  CONFIG.S_AXI.HAS_WSTRB {1} \
+  CONFIG.S_AXI.ID_WIDTH {0} \
+  CONFIG.S_AXI.INSERT_VIP {0} \
+  CONFIG.S_AXI.MAX_BURST_LENGTH {256} \
+  CONFIG.S_AXI.NUM_READ_OUTSTANDING {1} \
+  CONFIG.S_AXI.NUM_READ_THREADS {1} \
+  CONFIG.S_AXI.NUM_WRITE_OUTSTANDING {1} \
+  CONFIG.S_AXI.NUM_WRITE_THREADS {1} \
+  CONFIG.S_AXI.PHASE {0.0} \
+  CONFIG.S_AXI.PROTOCOL {AXI4} \
+  CONFIG.S_AXI.READ_WRITE_MODE {READ_WRITE} \
+  CONFIG.S_AXI.RUSER_BITS_PER_BYTE {0} \
+  CONFIG.S_AXI.RUSER_WIDTH {0} \
+  CONFIG.S_AXI.SUPPORTS_NARROW_BURST {1} \
+  CONFIG.S_AXI.WUSER_BITS_PER_BYTE {0} \
+  CONFIG.S_AXI.WUSER_WIDTH {0} \
+  CONFIG.S_AXI_DEBUG.ADDR_WIDTH {32} \
+  CONFIG.S_AXI_DEBUG.ARUSER_WIDTH {0} \
+  CONFIG.S_AXI_DEBUG.AWUSER_WIDTH {0} \
+  CONFIG.S_AXI_DEBUG.BUSER_WIDTH {0} \
+  CONFIG.S_AXI_DEBUG.CLK_DOMAIN {} \
+  CONFIG.S_AXI_DEBUG.DATA_WIDTH {32} \
+  CONFIG.S_AXI_DEBUG.FREQ_HZ {100000000} \
+  CONFIG.S_AXI_DEBUG.HAS_BRESP {1} \
+  CONFIG.S_AXI_DEBUG.HAS_BURST {1} \
+  CONFIG.S_AXI_DEBUG.HAS_CACHE {1} \
+  CONFIG.S_AXI_DEBUG.HAS_LOCK {1} \
+  CONFIG.S_AXI_DEBUG.HAS_PROT {1} \
+  CONFIG.S_AXI_DEBUG.HAS_QOS {1} \
+  CONFIG.S_AXI_DEBUG.HAS_REGION {1} \
+  CONFIG.S_AXI_DEBUG.HAS_RRESP {1} \
+  CONFIG.S_AXI_DEBUG.HAS_WSTRB {1} \
+  CONFIG.S_AXI_DEBUG.ID_WIDTH {0} \
+  CONFIG.S_AXI_DEBUG.INSERT_VIP {0} \
+  CONFIG.S_AXI_DEBUG.MAX_BURST_LENGTH {256} \
+  CONFIG.S_AXI_DEBUG.NUM_READ_OUTSTANDING {1} \
+  CONFIG.S_AXI_DEBUG.NUM_READ_THREADS {1} \
+  CONFIG.S_AXI_DEBUG.NUM_WRITE_OUTSTANDING {1} \
+  CONFIG.S_AXI_DEBUG.NUM_WRITE_THREADS {1} \
+  CONFIG.S_AXI_DEBUG.PHASE {0.0} \
+  CONFIG.S_AXI_DEBUG.PROTOCOL {AXI4} \
+  CONFIG.S_AXI_DEBUG.READ_WRITE_MODE {READ_WRITE} \
+  CONFIG.S_AXI_DEBUG.RUSER_BITS_PER_BYTE {0} \
+  CONFIG.S_AXI_DEBUG.RUSER_WIDTH {0} \
+  CONFIG.S_AXI_DEBUG.SUPPORTS_NARROW_BURST {1} \
+  CONFIG.S_AXI_DEBUG.WUSER_BITS_PER_BYTE {0} \
+  CONFIG.S_AXI_DEBUG.WUSER_WIDTH {0} " [get_ips design_1_visoin_robot_2_microblaze_riscv_0_0]
+
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Wed May 20 16:46:16 2026
+| Host         : betaboy running 64-bit Ubuntu 24.04.4 LTS
+| Command      : upgrade_ip
+| Device       : xc7a35tcpg236-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_visoin_robot_2_mdm_1_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_visoin_robot_2_mdm_1_0 (xilinx.com:ip:mdm_riscv:1.0) from (Rev. 5) to (Rev. 3)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Wed May 20 16:46:16 2026
+| Host         : betaboy running 64-bit Ubuntu 24.04.4 LTS
+| Command      : upgrade_ip
+| Device       : xc7a35tcpg236-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_visoin_robot_2_lmb_bram_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_visoin_robot_2_lmb_bram_0 (xilinx.com:ip:blk_mem_gen:8.4) from (Rev. 11) to (Rev. 9)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Wed May 20 16:46:16 2026
+| Host         : betaboy running 64-bit Ubuntu 24.04.4 LTS
+| Command      : upgrade_ip
+| Device       : xc7a35tcpg236-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_visoin_robot_2_ilmb_v10_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_visoin_robot_2_ilmb_v10_0 (xilinx.com:ip:lmb_v10:3.0) from (Rev. 15) to (Rev. 14)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Wed May 20 16:46:16 2026
+| Host         : betaboy running 64-bit Ubuntu 24.04.4 LTS
+| Command      : upgrade_ip
+| Device       : xc7a35tcpg236-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_visoin_robot_2_ilmb_bram_if_cntlr_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_visoin_robot_2_ilmb_bram_if_cntlr_0 (xilinx.com:ip:lmb_bram_if_cntlr:4.0) from (Rev. 26) to (Rev. 25)
+
+2. Upgrade messages
+-------------------
+
+Set parameter C_MASK1 to value 0x0000000000800000 (source 'default')
+Set parameter C_MASK2 to value 0x0000000000800000 (source 'default')
+Set parameter C_MASK3 to value 0x0000000000800000 (source 'default')
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Wed May 20 16:46:16 2026
+| Host         : betaboy running 64-bit Ubuntu 24.04.4 LTS
+| Command      : upgrade_ip
+| Device       : xc7a35tcpg236-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_visoin_robot_2_dlmb_v10_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_visoin_robot_2_dlmb_v10_0 (xilinx.com:ip:lmb_v10:3.0) from (Rev. 15) to (Rev. 14)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Wed May 20 16:46:16 2026
+| Host         : betaboy running 64-bit Ubuntu 24.04.4 LTS
+| Command      : upgrade_ip
+| Device       : xc7a35tcpg236-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_visoin_robot_2_dlmb_bram_if_cntlr_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_visoin_robot_2_dlmb_bram_if_cntlr_0 (xilinx.com:ip:lmb_bram_if_cntlr:4.0) from (Rev. 26) to (Rev. 25)
+
+2. Upgrade messages
+-------------------
+
+Set parameter C_MASK1 to value 0x0000000000800000 (source 'default')
+Set parameter C_MASK2 to value 0x0000000000800000 (source 'default')
+Set parameter C_MASK3 to value 0x0000000000800000 (source 'default')
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Wed May 20 16:46:16 2026
+| Host         : betaboy running 64-bit Ubuntu 24.04.4 LTS
+| Command      : upgrade_ip
+| Device       : xc7a35tcpg236-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_visoin_robot_2_clk_wiz_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_visoin_robot_2_clk_wiz_0 (xilinx.com:ip:clk_wiz:6.0) from (Rev. 16) to (Rev. 15)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Wed May 20 16:46:16 2026
+| Host         : betaboy running 64-bit Ubuntu 24.04.4 LTS
+| Command      : upgrade_ip
+| Device       : xc7a35tcpg236-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_visoin_robot_2_axi_uartlite_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_visoin_robot_2_axi_uartlite_0_0 (xilinx.com:ip:axi_uartlite:2.0) from (Rev. 39) to (Rev. 37)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Wed May 20 16:46:16 2026
+| Host         : betaboy running 64-bit Ubuntu 24.04.4 LTS
+| Command      : upgrade_ip
+| Device       : xc7a35tcpg236-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_visoin_robot_2_axi_smc_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_visoin_robot_2_axi_smc_0 (xilinx.com:ip:smartconnect:1.0) from (Rev. 27) to (Rev. 25)
+
+After upgrade, an IP may have parameter and port differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality. Also, please review the updated IP instantiation template to ensure proper connectivity, and update your design if required.
+
+2. Connection and Interface Information
+---------------------------------------
+
+Connection and Interface information can not be compared for deferred elaboration IPs.
+design_1_visoin_robot_2_axi_smc_0 may have connection or interface changes.
+
+
